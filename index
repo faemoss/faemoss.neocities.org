@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faemoss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="assets/FaeMossLogo.png" alt="Faemoss Wooden Sign" class="logo">
+        <nav>
+            <a href="#">Home</a>
+            <a href="https://madebyfaemoss.itch.io/">Itch.io</a>
+            <a href="#">Support</a>
+        </nav>
+    </header>
+
+    <main class="parchment">
+        <section class="welcome">
+            <h2>Welcome to the Moss</h2>
+            <p>A cozy corner for writing, tea, games, and retro fantasy.</p>
+        </section>
+
+        <aside class="currently">
+            <h3>What I'm Up To</h3>
+            <ul>
+                <li><strong>Listening to:</strong> Into My Arms by Deane</li>
+                <li><strong>Reading:</strong> The Others series by Anne Bishop</li>
+                <li><strong>Playing:</strong> Stardew Valley</li>
+            </ul>
+        </aside>
+    </main>
+</body>
+</html>
