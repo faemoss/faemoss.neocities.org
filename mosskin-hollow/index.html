@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FaeMoss Goblin</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./settings.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <main class="companion">
+    <header>
+      <p class="site-name">FaeMoss</p>
+      <h1>Mosskin Hollow</h1>
+    </header>
+    <div class="clearing">
+      <canvas id="woodland" width="160" height="100" aria-hidden="true"></canvas>
+      <p class="bubble" id="speech" role="status"></p>
+      <noscript><p class="bubble">Enable JavaScript to meet Mosskin.</p></noscript>
+    </div>
+    <div class="fullness">
+      <label for="fullness">Fullness</label>
+      <meter id="fullness" min="0" max="100" value="0"></meter>
+      <output id="fullness-value" for="fullness" aria-hidden="true"></output>
+    </div>
+    <div class="actions">
+      <button id="feed" type="button" disabled>Feed</button>
+      <button id="talk" type="button" disabled>Talk</button>
+    </div>
+  </main>
+</body>
+</html>
